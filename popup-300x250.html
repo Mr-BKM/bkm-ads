@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="90">
   <title>BKM Ad 300x250</title>
   <style>
     html, body {
@@ -28,6 +27,12 @@
       margin: auto;
     }
   </style>
+  <script>
+    setTimeout(function() {
+      var baseUrl = window.location.href.split('?')[0];
+      window.location.replace(baseUrl + '?t=' + Date.now());
+    }, 90000);
+  </script>
 </head>
 <body>
   <div class="ad-box">
