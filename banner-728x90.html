@@ -1,22 +1,57 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BKM Ad 728x90</title>
   <style>
-    * { margin: 0; padding: 0; }
-    body { background: #1A1A1A; display: flex; justify-content: center; align-items: center; overflow: hidden; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #1A1A1A;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+    .ad-box {
+      width: 728px;
+      height: 90px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: auto;
+    }
+    iframe {
+      max-width: 100% !important;
+      max-height: 100% !important;
+      border: 0 !important;
+    }
   </style>
+  <script>
+    setTimeout(function() {
+      var baseUrl = window.location.href.split('?')[0];
+      window.location.replace(baseUrl + '?t=' + Date.now());
+    }, 90000);
+  </script>
 </head>
 <body>
-  <script>
-  atOptions = {
-    'key' : '7f34e6fa6d904a5dc176fc8cc2b992e3',
-    'format' : 'iframe',
-    'height' : 90,
-    'width' : 728,
-    'params' : {}
-  };
-</script>
-<script data-cfasync="false" src="https://bauval.org/22/7f34e6fa6d904a5dc176fc8cc2b992e3"></script>
+  <div class="ad-box">
+    <script>
+      (function(qpupxg){
+      var d = document,
+          s = d.createElement('script'),
+          l = d.currentScript || d.scripts[d.scripts.length - 1];
+      s.settings = qpupxg || {};
+      s.src = "https://puzzled-society.com/brX.VtsfdtGWl-0LYwWpcu/AeRmn9UuHZcUHlLk/PUTucf4/MNDSQQyGNpTQMitbNbz/gUwPNoD-Ik1/NQwb";
+      s.async = true;
+      s.referrerPolicy = 'no-referrer-when-downgrade';
+      l.parentNode.insertBefore(s, l);
+      })({})
+    </script>
+  </div>
 </body>
 </html>
